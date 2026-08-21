@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hymn_red">#FFC62828</color>
+    <color name="hymn_red_dark">#FFB71C1C</color>
+    <color name="hymn_red_light">#FFE53935</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surface_dark">#FF121212</color>
+</resources>

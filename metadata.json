@@ -1,0 +1,6 @@
+{
+  "name": "Ndebele Hymnal",
+  "description": "Offline-first Ndebele hymn book with search, favorites, numeric jump keypad, and customizable reading preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
