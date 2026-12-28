@@ -10,11 +10,11 @@ plugins {
 }
 
 android {
-  namespace = "com.example"
+  namespace = "com.methodist_ndebele_hymnal"
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.hymnal.ndblhm"
+    applicationId = "com.methodist_ndebele_hymnal"
     minSdk = 24
     targetSdk = 36
     versionCode = 1
